@@ -31,3 +31,4 @@ print("d:",d)
 <img width="337" height="230" alt="image" src="https://github.com/user-attachments/assets/1c9eb78c-ad3d-49fb-a598-6d2b1b145f8d" />
 
 ## Result
+Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False.
